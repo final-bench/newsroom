@@ -5,6 +5,9 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
 
+### 2026-11-30
+- 🇰🇷 **Chosun Biz**: [Chosun Biz: VIDRAFT unveils NaVi 180, a laptop system running a 180B-parameter AI, with Darwin-180B, No. 1 open model in math and science reasoning, plus memory, automation and security without internet](https://biz.chosun.com/industry/business_info/2026/11/30/RWYQU372LBHCLLUDB2WNECKOG4/)
+
 ### 2026-11-28
 - 🇰🇷 **En la Red MX (Mexico)**: [En la Red MX (Mexico): VIDRAFT's Darwin-180B-RSI leads the official MDPBench on Hugging Face with 83.65, ahead of Qwen3.5-397B and Kimi-K3 in document parsing across 17 languages including Spanish](https://enlaredmx.com/2026/11/28/darwin-180b-rsi-lidera-mdpbench-en-analisis-de-documentos/)
 
@@ -211,7 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-01
 - 🇪🇸 **🇪🇸 DonWeb (Spanish)**: [Darwin-180B-RSI leads legal benchmarks without studying law](https://blog.donweb.com/darwin-180b-rsi-benchmark-legal-lexam/)
-- 🇰🇷 **AI Times**: [VIDRAFT tops a global legal benchmark without training on legal data](https://www.aitimes.com/news/articleView.html?idxno=215851)
 
 ---
 

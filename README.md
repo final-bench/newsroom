@@ -6,6 +6,9 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 
 ### 2026-12-01
+- 🇹🇼 **BigGo Finance (Taiwan)**: [BigGo Finance (Taiwan): VIDRAFT puts a 180B-parameter AI into a single laptop, targeting closed-network markets](https://finance.biggo.com.tw/news/fd7ea93d-8d90-4b70-8246-38ba3266a3a7)
+- 🇯🇵 **BigGo Finance (Japan)**: [BigGo Finance (Japan): VIDRAFT fits a 180B-parameter AI on one laptop to win closed-network markets](https://finance.biggo.jp/news/fd7ea93d-8d90-4b70-8246-38ba3266a3a7)
+- 🌐 **BigGo Finance (Global)**: [BigGo Finance: VIDRAFT puts an 180-billion-parameter AI on a single laptop, targeting air-gapped networks](https://finance.biggo.com/news/fd7ea93d-8d90-4b70-8246-38ba3266a3a7)
 - 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT fits a 180B-parameter AI into a single laptop, targeting closed-network finance, public and defense markets with the NaVi 180 on-premise AI system](https://zdnet.co.kr/view/?no=20261201110859)
 
 ### 2026-11-30
@@ -209,11 +212,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 ### 2026-10-03
 - 🇨🇳 **Baidu Baijiahao (China)**: [Baidu Baijiahao (AI Ziyou): a 180B model on a laptop at 87.65%, VIDRAFT's 4-bit POCKET-Darwin-180B build](https://baijiahao.baidu.com/s?id=1877979202618025410)
 - 🇨🇳 **Toutiao (China)**: [A 180B model on a laptop at 87.65%: POCKET-Darwin-180B](https://www.toutiao.com/article/7692103575425663530/)
-
-### 2026-10-02
-- 🌐 **n1n.ai (Global)**: [How to run a 180B-parameter LLM on a laptop without a GPU: POCKET-Darwin-180B](https://explore.n1n.ai/blog/how-to-run-180b-llm-on-laptop-without-gpu-2026-10-02)
-- 🇰🇷 **AI Times**: [VIDRAFT earns 'research institution' verification on China's ModelScope, plans China entry with AX-RAY](https://www.aitimes.com/news/articleView.html?idxno=215897)
-- 🇰🇷 **ZDNet Korea**: [VIDRAFT earns research-institution verification on 'China's Hugging Face', ModelScope](https://zdnet.co.kr/view/?no=20261002113808)
 
 ---
 

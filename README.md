@@ -5,6 +5,9 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
 
+### 2026-12-01
+- 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT fits a 180B-parameter AI into a single laptop, targeting closed-network finance, public and defense markets with the NaVi 180 on-premise AI system](https://zdnet.co.kr/view/?no=20261201110859)
+
 ### 2026-11-30
 - 🇰🇷 **IT Chosun**: [IT Chosun: VIDRAFT unveils NaVi 180, an on-premise AI system that puts a high-performance local AI environment on a laptop PC](https://it.chosun.com/news/articleView.html?idxno=3000000002160)
 - 🇰🇷 **Chosun Biz**: [Chosun Biz: VIDRAFT unveils NaVi 180, a laptop system running a 180B-parameter AI, with Darwin-180B, No. 1 open model in math and science reasoning, plus memory, automation and security without internet](https://biz.chosun.com/industry/business_info/2026/11/30/RWYQU372LBHCLLUDB2WNECKOG4/)
@@ -211,7 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🌐 **n1n.ai (Global)**: [How to run a 180B-parameter LLM on a laptop without a GPU: POCKET-Darwin-180B](https://explore.n1n.ai/blog/how-to-run-180b-llm-on-laptop-without-gpu-2026-10-02)
 - 🇰🇷 **AI Times**: [VIDRAFT earns 'research institution' verification on China's ModelScope, plans China entry with AX-RAY](https://www.aitimes.com/news/articleView.html?idxno=215897)
 - 🇰🇷 **ZDNet Korea**: [VIDRAFT earns research-institution verification on 'China's Hugging Face', ModelScope](https://zdnet.co.kr/view/?no=20261002113808)
-- 🇫🇷 **jls42 (France)**: [AI news, Oct 2: VIDRAFT releases POCKET-Darwin-180B, a 111 GB 4-bit GGUF that runs on CPU and laptops](https://www.jls42.org/en/news/ia-actualites-02-oct-2026/)
 
 ---
 

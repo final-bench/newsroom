@@ -1,11 +1,12 @@
 # VIDRAFT in the News
 
-Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-02.
+Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-03.
 
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
 
 ### 2026-12-02
+- 🇰🇷 **IT Chosun**: [IT Chosun: From AI to Quantum Computing, Vidraft, a Deep-Tech Enterprise with Proprietary AI R&D Capabilities [Seoul AI Hub 2027]](https://it.chosun.com/news/articleView.html?idxno=3000000002324)
 - 🇰🇷 **The Korea Economic Daily**: [VIDRAFT unveils NaVi 180, an on-premise AI system that runs on a single laptop](https://www.hankyung.com/article/202612012325O)
 
 ### 2026-12-01
@@ -209,7 +210,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇰🇷 **AI Times**: [VIDRAFT runs a 180B model on a consumer laptop with its POCKET lightweight strategy](https://www.aitimes.com/news/articleView.html?idxno=216005)
 - 🇰🇷 **IT Chosun**: [VIDRAFT: 23 of 25 public AI models flagged for risky agent behavior (AX-RAY)](https://it.chosun.com/news/articleView.html?idxno=2023092171457)
 - 🇰🇷 **Hankyung**: [VIDRAFT selected to use Quantinuum's Nexus quantum computing platform](https://www.hankyung.com/article/202610065636O)
-- 🇰🇷 **Digital Times**: [QuantID maps all 48 Hugging Face official AI benchmarks in one live view](https://www.dt.co.kr/article/12087570?ref=naver)
 
 ---
 

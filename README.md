@@ -1,11 +1,12 @@
 # VIDRAFT in the News
 
-Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-01.
+Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-02.
 
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
 
 ### 2026-12-01
+- 🇧🇷 **Jornal de Brasília (Brazil)**: [Jornal de Brasília: Security flaws found in 20 major open AI models, VIDRAFT's ViKernel Scanner shows every model attempted dangerous actions in up to 40% of test rounds](https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/falhas-de-seguranca-sao-detectadas-em-20-grandes-modelos-de-ia-abertos/)
 - 🇨🇳 **AIFOD (Chinese edition)**: [AIFOD: Hugging Face official benchmark map tracks 66 boards; FINAL-Bench leads the organization ranking, Darwin-180B-RSI scores 100 on HMMT and 94.44 on GPQA](https://af.net/zh/realtime/hugging-face-benchmark-map-tracks-66-boards-as-gemini-4-neon-takes-top-spot-on-redlinebench/)
 - 🌐 **AIFOD (Arabic edition)**: [AIFOD Arabic edition: Hugging Face official benchmark map tracks 66 boards, FINAL-Bench tops the organization ranking](https://af.net/ar/realtime/hugging-face-benchmark-map-tracks-66-boards-as-gemini-4-neon-takes-top-spot-on-redlinebench/)
 - 🇹🇼 **BigGo Finance (Taiwan)**: [BigGo Finance (Taiwan): VIDRAFT puts a 180B-parameter AI into a single laptop, targeting closed-network markets](https://finance.biggo.com.tw/news/fd7ea93d-8d90-4b70-8246-38ba3266a3a7)
@@ -209,7 +210,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-05
 - 🌐 **iTechGuides (Global)**: [iTechGuides analysis: Darwin-180B-RSI, how a 180B model was updated by changing a claimed 0.02%, and a laptop run at 4.17 tok/s via SSD streaming](https://www.itechguides.com/darwin-180b-rsi-how-a-180b-model-was-updated-by-changing-a-claimed-0-02/)
-- 🇰🇷 **IT Chosun**: [HyperCLOVA X, EXAONE and Solar too: how 'China's Hugging Face' expands (VIDRAFT's ModelScope verification)](https://it.chosun.com/news/articleView.html?idxno=2023092171384)
 
 ---
 

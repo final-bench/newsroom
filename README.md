@@ -1,9 +1,12 @@
 # VIDRAFT in the News
 
-Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-06.
+Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-07.
 
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
+
+### 2026-12-07
+- 🇰🇷 **The Dong-A Ilbo**: [Big Tech grows AI, VIDRAFT attaches a 'library': ColdWeight lifts Korean accuracy from 17.2 to 80.6](https://www.donga.com/news/It/article/all/20261207/135154832/1)
 
 ### 2026-12-05
 - 🇰🇷 **vibecoding (Poland)**: [vibecoding (Poland): VIDRAFT's ColdWeight lifts Darwin-35B's Korean factual accuracy from 20 to 56 without retraining](https://vibecoding.inc/articles/coldweight-lifts-darwin-35b-accuracy-from-20-to-56)
@@ -211,7 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 ### 2026-10-06
 - 🇰🇷 **Newsbell**: [VIDRAFT finds risky agent behavior in 23 of 25 public AI models with AX-RAY](https://www.newsbell.co.kr/media/article/1794326/)
 - 🌐 **Local AI Zone (Global)**: [POCKET-Darwin-180B featured in Local AI Zone's October AI model dispatch](https://local-ai-zone.github.io/blog/October_2026_AI_Model_Updates.html)
-- 🇰🇷 **AI Times**: [VIDRAFT runs a 180B model on a consumer laptop with its POCKET lightweight strategy](https://www.aitimes.com/news/articleView.html?idxno=216005)
 
 ---
 

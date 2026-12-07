@@ -6,6 +6,7 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 
 ### 2026-12-07
+- 🇰🇷 **AI Times**: [AI Times: VIDRAFT raises Korean benchmark scores 4 to 6 times without retraining, ColdWeight lifts MultiLoKo from 17.2 to 80.6 and KorQuAD from 14.0 to 81.2](https://www.aitimes.com/news/articleView.html?idxno=218174)
 - 🇰🇷 **The Dong-A Ilbo**: [Big Tech grows AI, VIDRAFT attaches a 'library': ColdWeight lifts Korean accuracy from 17.2 to 80.6](https://www.donga.com/news/It/article/all/20261207/135154832/1)
 
 ### 2026-12-05
@@ -213,7 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-06
 - 🇰🇷 **Newsbell**: [VIDRAFT finds risky agent behavior in 23 of 25 public AI models with AX-RAY](https://www.newsbell.co.kr/media/article/1794326/)
-- 🌐 **Local AI Zone (Global)**: [POCKET-Darwin-180B featured in Local AI Zone's October AI model dispatch](https://local-ai-zone.github.io/blog/October_2026_AI_Model_Updates.html)
 
 ---
 

@@ -1,9 +1,15 @@
 # VIDRAFT in the News
 
-Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-07.
+Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-09.
 
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
+
+### 2026-12-09
+- 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT lifts Korean accuracy 4.7 times without retraining, ColdWeight raises MultiLoKo Korean from 17.2 to 80.6 and scores 67.2 against 49.6 for top-5 retrieval RAG with the same model and knowledge store](https://zdnet.co.kr/view/?no=20261209133855)
+
+### 2026-12-08
+- 🇰🇷 **Chosun Biz**: [Chosun Biz: VIDRAFT releases comparative evaluation of its AI knowledge retrieval technology ColdWeight, scoring 17.6 points higher than top-5 retrieval RAG with the same model and knowledge store](https://biz.chosun.com/industry/business_info/2026/12/08/2EKUTJPH7JBH7PL75WGJ4M7VY4/)
 
 ### 2026-12-07
 - 🇰🇷 **AI Times**: [AI Times: VIDRAFT raises Korean benchmark scores 4 to 6 times without retraining, ColdWeight lifts MultiLoKo from 17.2 to 80.6 and KorQuAD from 14.0 to 81.2](https://www.aitimes.com/news/articleView.html?idxno=218174)
@@ -208,12 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇰🇷 **The Dong-A Ilbo**: [VIDRAFT meets global investment, public and distribution partners at Smart Life Week 2026](https://www.donga.com/news/Economy/article/all/20261008/134809279/1)
 - 🌐 **Entangled Future (Global)**: [Global quantum database Entangled Future lists VIDRAFT's QuantumOS in its Korea guide](https://entangledfuture.com/south-korea/)
 - 🌐 **SAVRN (Global)**: [AI infrastructure platform SAVRN lists FINAL-Bench's OSC superconductor dataset (5.1k monthly downloads)](https://savrn.com/datasets/osc-superconductor)
-
-### 2026-10-07
-- 🇨🇳 **Lingquan AI**: [A 180B model runs on a gaming laptop: VIDRAFT POCKET-Darwin-180B](https://xn--bww51f.com/insights/4098)
-
-### 2026-10-06
-- 🇰🇷 **Newsbell**: [VIDRAFT finds risky agent behavior in 23 of 25 public AI models with AX-RAY](https://www.newsbell.co.kr/media/article/1794326/)
 
 ---
 

@@ -1,9 +1,12 @@
 # VIDRAFT in the News
 
-Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-09.
+Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidraft.net](https://vidraft.net). Updated 2026-12-13.
 
 [![Website](https://img.shields.io/badge/Website-vidraft.net-4ea8ff)](https://vidraft.net) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-FINAL--Bench-ffb020)](https://huggingface.co/FINAL-Bench) [![THE VC](https://img.shields.io/badge/THE_VC-profile-0a66c2)](https://thevc.kr/vidraft)
 
+
+### 2026-12-12
+- 🌐 **Goodiebase (Global)**: [Goodiebase (Global): VIDRAFT's CellOS contest asks how to teach 1,024 digital neurons when the rules change; with identical circuits and lessons, one retry added about 2.1 points on one track and cost 0.39 points when every rule reversed](https://www.goodiebase.com/news/cellos-brain-challenge-teaching-digital-neurons)
 
 ### 2026-12-09
 - 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT lifts Korean accuracy 4.7 times without retraining, ColdWeight raises MultiLoKo Korean from 17.2 to 80.6 and scores 67.2 against 49.6 for top-5 retrieval RAG with the same model and knowledge store](https://zdnet.co.kr/view/?no=20261209133855)
@@ -213,7 +216,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇰🇷 **The Korea Economic Daily**: [VIDRAFT discusses investment and supply partnerships with global investors at Smart Life Week 2026](https://www.hankyung.com/article/202610081705O)
 - 🇰🇷 **The Dong-A Ilbo**: [VIDRAFT meets global investment, public and distribution partners at Smart Life Week 2026](https://www.donga.com/news/Economy/article/all/20261008/134809279/1)
 - 🌐 **Entangled Future (Global)**: [Global quantum database Entangled Future lists VIDRAFT's QuantumOS in its Korea guide](https://entangledfuture.com/south-korea/)
-- 🌐 **SAVRN (Global)**: [AI infrastructure platform SAVRN lists FINAL-Bench's OSC superconductor dataset (5.1k monthly downloads)](https://savrn.com/datasets/osc-superconductor)
 
 ---
 

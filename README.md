@@ -9,6 +9,7 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇨🇳 **探兔AI导航 Tantu AI (China)**: [Tantu AI (China): VIDRAFT's CellOS challenge has entrants submit teaching strategies rather than new models, scored 40 for learning, 40 for adaptation and 20 for retention across nine tracks worth 900 points, with $5,000 in prizes and a March 31, 2027 deadline](https://www.navtool.cn/3348.html)
 
 ### 2026-12-13
+- 🇨🇳 **NetEase (China)**: [NetEase (China): 1,024 digital neurons run on a virtual RISC-V processor inside frozen LLM weights and keep their memory after the rules are reversed, covering VIDRAFT's CellOS NeuroCore and its $5,000 Brain Challenge](https://www.163.com/dy/article/LE2ENIOE05561FZU.html)
 - 🇧🇷 **Shinobis News (Brazil)**: [Shinobis News (Brazil): VIDRAFT's CellOS challenge offers $5,000 for strategies that teach 1,024 digital neurons; one extra attempt after a mistake raised the T1 average by 2.114 points and lowered T4 by 0.391](https://www.shinobisnews.com.br/noticia/desafio-cellos-propoe-ensinar-1-024-neuronios-digitais)
 
 ### 2026-12-12
@@ -217,9 +218,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-10
 - 🌐 **Elite Test Engineering**: [Tuning POCKET-Darwin-180B on a Mac Studio: What Improved, What Didn't, and Why](https://elitetestengineering.substack.com/p/tuning-pocket-darwin-180b-on-a-mac)
-
-### 2026-10-09
-- 🌐 **S1MB Leaderboard (Global)**: [VIDRAFT Darwin ZTC v2 tops the System One Mosaic Benchmark (102 models), beating OpenJev-27B and AutoJev-27B](https://huggingface.co/spaces/hotchpotch/S1MB-leaderboard)
 
 ---
 

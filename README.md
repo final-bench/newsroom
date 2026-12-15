@@ -8,8 +8,14 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 ### 2026-12-14
 - 🇨🇳 **探兔AI导航 Tantu AI (China)**: [Tantu AI (China): VIDRAFT's CellOS challenge has entrants submit teaching strategies rather than new models, scored 40 for learning, 40 for adaptation and 20 for retention across nine tracks worth 900 points, with $5,000 in prizes and a March 31, 2027 deadline](https://www.navtool.cn/3348.html)
 
+### 2026-12-13
+- 🇧🇷 **Shinobis News (Brazil)**: [Shinobis News (Brazil): VIDRAFT's CellOS challenge offers $5,000 for strategies that teach 1,024 digital neurons; one extra attempt after a mistake raised the T1 average by 2.114 points and lowered T4 by 0.391](https://www.shinobisnews.com.br/noticia/desafio-cellos-propoe-ensinar-1-024-neuronios-digitais)
+
 ### 2026-12-12
 - 🌐 **Goodiebase (Global)**: [Goodiebase (Global): VIDRAFT's CellOS contest asks how to teach 1,024 digital neurons when the rules change; with identical circuits and lessons, one retry added about 2.1 points on one track and cost 0.39 points when every rule reversed](https://www.goodiebase.com/news/cellos-brain-challenge-teaching-digital-neurons)
+
+### 2026-12-10
+- 🌐 **MindPattern (Global)**: [MindPattern (Global): VIDRAFT's Darwin-35B-ZTC-ColdWeight reads its own hidden state in about 0.11 seconds to pick which answers to retry, flagging 67 of 198 GPQA Diamond questions and going from 168 to 176 correct, 88.89 including retries](https://mindpattern.ai/s/2026-12-10-vidraft-s-darwin-35b-ztc-coldweight-reads-its-own-hidden-state-to-decide-which-answer)
 
 ### 2026-12-09
 - 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT lifts Korean accuracy 4.7 times without retraining, ColdWeight raises MultiLoKo Korean from 17.2 to 80.6 and scores 67.2 against 49.6 for top-5 retrieval RAG with the same model and knowledge store](https://zdnet.co.kr/view/?no=20261209133855)
@@ -214,10 +220,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-09
 - 🌐 **S1MB Leaderboard (Global)**: [VIDRAFT Darwin ZTC v2 tops the System One Mosaic Benchmark (102 models), beating OpenJev-27B and AutoJev-27B](https://huggingface.co/spaces/hotchpotch/S1MB-leaderboard)
-
-### 2026-10-08
-- 🇰🇷 **The Korea Economic Daily**: [VIDRAFT discusses investment and supply partnerships with global investors at Smart Life Week 2026](https://www.hankyung.com/article/202610081705O)
-- 🇰🇷 **The Dong-A Ilbo**: [VIDRAFT meets global investment, public and distribution partners at Smart Life Week 2026](https://www.donga.com/news/Economy/article/all/20261008/134809279/1)
 
 ---
 

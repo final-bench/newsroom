@@ -6,6 +6,7 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 
 ### 2026-12-14
+- 🇰🇷 **ZDNet Korea**: [ZDNet Korea: VIDRAFT presents as an industry best-practice case at the Korean government's advanced GPU support program results event](https://zdnet.co.kr/view/?no=20261214145124)
 - 🇨🇳 **探兔AI导航 Tantu AI (China)**: [Tantu AI (China): VIDRAFT's CellOS challenge has entrants submit teaching strategies rather than new models, scored 40 for learning, 40 for adaptation and 20 for retention across nine tracks worth 900 points, with $5,000 in prizes and a March 31, 2027 deadline](https://www.navtool.cn/3348.html)
 
 ### 2026-12-13
@@ -215,9 +216,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 
 ### 2026-10-11
 - 🇰🇷 **VIDRAFT**: [Open Quantum Challenge: both seasons launch today on Hugging Face: quantum simulation and QEC decoding on a GPU, no quantum computer (2,000 USD total prize)](https://huggingface.co/spaces/FINAL-Bench/open-quantum-challenge)
-
-### 2026-10-10
-- 🌐 **Elite Test Engineering**: [Tuning POCKET-Darwin-180B on a Mac Studio: What Improved, What Didn't, and Why](https://elitetestengineering.substack.com/p/tuning-pocket-darwin-180b-on-a-mac)
 
 ---
 

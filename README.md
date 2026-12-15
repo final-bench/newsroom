@@ -30,6 +30,7 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇰🇷 **The Dong-A Ilbo**: [Big Tech grows AI, VIDRAFT attaches a 'library': ColdWeight lifts Korean accuracy from 17.2 to 80.6](https://www.donga.com/news/It/article/all/20261207/135154832/1)
 
 ### 2026-12-05
+- 🇨🇳 **GETAI.APP (China)**: [GETAI.APP (China): VIDRAFT releases the ColdWeight architecture and Apache-2.0 Darwin-35B weights, keeping changeable facts in an external store while the model focuses on reasoning; MultiLoKo rises from 20.0 to 56.0 and HotpotQA from 33.3 to 74.7 without retraining](https://getai.app/news/vidraft-darwin-coldweight-retrieval/)
 - 🇰🇷 **vibecoding (Poland)**: [vibecoding (Poland): VIDRAFT's ColdWeight lifts Darwin-35B's Korean factual accuracy from 20 to 56 without retraining](https://vibecoding.inc/articles/coldweight-lifts-darwin-35b-accuracy-from-20-to-56)
 - 🇯🇵 **AI Kidou (Japan)**: [AI Kidou (Japan): VIDRAFT's ColdWeight hands facts to the model at question time without changing its weights, lifting Korean MultiLoKo from 20.0 to 56.0 and HotpotQA from 33.3 to 74.7](https://ai-kidou.jp/sokuho/coldweight-darwin-35b/)
 
@@ -213,9 +214,6 @@ Press coverage and milestones for **VIDRAFT / FINAL-Bench**. Mirrored from [vidr
 - 🇮🇱 **ZiratAI**: [Open Quantum Challenge offers an open, GPU-based quantum simulation competition, organized by FINAL-Bench and built by VIDRAFT](https://ziratai.org/news/quantum-gpu-simulation-challenge)
 - 🇰🇷 **KSSBA News**: [VIDRAFT tops all 11 official Hugging Face benchmark leaderboards with Darwin-180B-RSI](https://www.kssba.or.kr/bbs/board.php?bo_table=news_02&wr_id=374)
 - 🇻🇳 **dangmua.com**: [Blog names VIDRAFT's Darwin-27B-ZTC-v2 as the open-weights alternative to a16z-backed Jev ($870M, $7.5B valuation)](https://dangmua.com/blog/jev-bets-870m-that-agents-shouldn-t-ask-an-llm-to-decide)
-
-### 2026-10-11
-- 🇰🇷 **VIDRAFT**: [Open Quantum Challenge: both seasons launch today on Hugging Face: quantum simulation and QEC decoding on a GPU, no quantum computer (2,000 USD total prize)](https://huggingface.co/spaces/FINAL-Bench/open-quantum-challenge)
 
 ---
 
